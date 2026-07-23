@@ -1,0 +1,47 @@
+p {
+  font-family: Arial;
+  font-size: 20px;
+}
+class {
+}
+.card {
+  background-color: deepskyblue;
+  margin: 16px;
+  padding: 18px;
+}
+.card1 {
+  background-color: #7575ff;
+  margin: 16px;
+  padding: 18px;
+}
+.card2 {
+  background-color: darkkhaki;
+  margin: 16px;
+  padding: 18px;
+}
+.add-to-cart {
+  background-color: darkgoldenrod;
+  padding: 0%;
+  border: 1%;
+}
+button {
+  background-color: #cccccc;
+}
+.card {
+  font-family: sans-serif;
+  font-size: medium;
+  color: chocolate;
+}
+.card1 {
+  font-family: sans-serif;
+  font-size: medium;
+  color: chocolate;
+}
+.card2 {
+  font-family: sans-serif;
+  font-size: medium;
+  color: chocolate;
+}
+.add-to-cart:hover {
+  background-color: #7575ff;
+}
